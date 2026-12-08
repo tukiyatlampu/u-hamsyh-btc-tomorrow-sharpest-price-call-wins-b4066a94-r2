@@ -1,0 +1,6 @@
+BTC tomorrow: sharpest price call wins.
+
+Write the sharpest possible BTC price call for tomorrow in at most 400 characters. Name a specific price/close, ground it in live levels (spot, recent high/low, key retracement or cost basis) and tomorrow's catalyst, and state an explicit invalidation — the level that proves the call wrong.
+
+Bounty: https://make.fun/bounty/u-hamsyh-btc-tomorrow-sharpest-price-call-wins-b4066a94
+Deadline: 9 Dec 2026, 07:00 WIB. Reward: $2.
